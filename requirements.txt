@@ -1,0 +1,7 @@
+transformers==4.38.2
+gradio==5.23.2
+torch
+pillow
+numpy
+requests
+beautifulsoup4
