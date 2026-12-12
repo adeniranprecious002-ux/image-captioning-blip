@@ -3,3 +3,8 @@ __pycache__/
 *.pyc
 .cache/
 .theia/
+my_env/
+__pycache__/
+*.pyc
+.theia/
+
