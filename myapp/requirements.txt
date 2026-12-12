@@ -1,0 +1,6 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+gradio==5.23.2
+transformers==4.38.2
+torch
+pillow
+numpy

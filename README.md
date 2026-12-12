@@ -16,5 +16,10 @@ Generates captions for images using Hugging Face's BLIP model.
     python3 image_captioning_app.py
     python3 automate_url_captioner.py
 
+## Demo
+![Image captioning app](demo-screenshot.png)
+
+Deployed on IBM Cloud Code Engine using Gradio and Salesforce BLIP. The `myapp/` folder contains the Dockerfile and app code used for deployment.
+
 ## Credit
 Based on the IBM Skills Network guided project "Give Meaningful Names to Your Photos with AI" (Apache 2.0).
